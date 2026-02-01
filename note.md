@@ -6,7 +6,7 @@ docker run -d
 
 # attu
 ```js
-docker run -p 3000:3000 -e MILVUS_URL=10.192.34.162:19530 zilliz/attu:v2.6
+docker run -p 3000:3000 -e MILVUS_URL=192.192.34.162:19530 zilliz/attu:v2.6
 ```
 
 ## 集合

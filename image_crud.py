@@ -55,7 +55,7 @@ class ImageCRUD:
             
             # MINIO配置
             possible_endpoints = [
-                "10.9.0.18:7130",    # 可能的API端口
+                "192.9.0.18:7130",    # 可能的API端口
             ]
             
             # 从环境变量获取认证信息，如果未设置则使用默认值

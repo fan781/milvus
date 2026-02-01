@@ -11,7 +11,7 @@ def upload_images_to_minio():
     # MINIO配置 - 尝试可能的端口组合
     # 根据web信息，控制台在7131端口，API端口可能不同
     possible_endpoints = [
-        "10.9.0.18:7130",    # 可能的API端口
+        "192.9.0.18:7130",    # 可能的API端口
     ]
     
     bucket_name = "flower"

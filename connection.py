@@ -9,7 +9,7 @@ from pathlib import Path
 import json
 
 class MilvusImageVectorizer:
-    def __init__(self, host="10.192.34.162", port=19530):
+    def __init__(self, host="192.192.34.162", port=19530):
         """
         初始化Milvus连接
         :param host: Milvus服务器地址
