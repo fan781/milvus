@@ -36,12 +36,6 @@ Milvus 集合包含以下字段：
 - **MinIO**: 图像文件的对象存储服务
 - **Milvus Standalone**: 向量数据库服务
 
-### 端口
-- Milvus API: 19530
-- Milvus 指标: 9091
-- MinIO API: 9000
-- MinIO 控制台: 9001
-
 ## 安装与设置
 
 ### 前置条件
